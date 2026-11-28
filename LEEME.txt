@@ -1,0 +1,31 @@
+ENGLISH SPRINT — REPASO UNIDADES 4 Y 5
+====================================
+
+USO SIN INTERNET
+1) Descomprimí el archivo ZIP completo.
+2) Abrí index.html en Chrome, Edge o Firefox.
+3) Elegí 4A / 4B / 5A / 5B / Vocabulario y después «Empezar práctica».
+4) Si errás, leé la explicación y luego usá «Repasar errores».
+
+INCLUYE
+- 205 preguntas de opción múltiple.
+- 75 basadas en TODO el mock, incluido Reading y una guía del Writing.
+- 85 adaptadas de las cuatro hojas de ejercicios de la profesora.
+- 27 seleccionadas/adaptadas de las páginas legibles del libro Empower B2.
+- 18 preguntas adicionales de refuerzo.
+- Las 22 fotografías originales del ZIP del libro y las 4 fotos de las hojas.
+- El mock original en Word.
+
+ACLARACIONES IMPORTANTES
+- Los ejercicios de completar y transformar se adaptaron a selección múltiple.
+- El Reading original pide responder por escrito; aquí tiene respuestas de opción múltiple.
+- El Writing original pide 120-150 palabras; las 5 preguntas de la web repasan la consigna
+  pero NO sustituyen la redacción real. La lección incluye un modelo para memorizar.
+- Las actividades del libro que dependen de audio, interacción oral, debates, imágenes
+  complejas o escritura libre están disponibles en las fotos, pero NO se adaptaron todas.
+- Los audios NO están incluidos.
+- El progreso se guarda en el almacenamiento del navegador/dispositivo, no se sincroniza.
+
+PUBLICAR OPCIONALMENTE
+Podés arrastrar la carpeta descomprimida a Netlify Drop para tener una URL pública.
+No es necesario para estudiar: funciona directamente al abrir index.html.
